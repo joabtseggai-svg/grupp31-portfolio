@@ -12,4 +12,24 @@ background-color: #ffffff;
 }
 /* Header och navigation  (Flexbox)  /
 .header  {
- u
+background-color: #1e3a5f;
+color:  #ffffff;
+padding:  16px 20px;
+display:  flex;
+flex-direction:  column;
+align-items: center;
+gap: 12px;
+}
+.header__logo {
+color: #ffffff;
+font-size: 22px;
+font-weight: bold;
+text-decoration: none;
+}
+.nav__list {
+list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
