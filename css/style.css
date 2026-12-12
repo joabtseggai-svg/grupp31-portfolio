@@ -55,7 +55,7 @@ margin: 0 0 16 px 0;
 color: #1e3a5f;
 }
 .intro__text {
-font-size: 18px:
+font-size: 18px;
 max-width: 600px;
 margin: 0 auto;
 }
@@ -86,7 +86,23 @@ gap: 20px;
 background-color: #ffffff;
 border: 1px solid #cccccc;
 border-radius: 6px;
-
-
+padding: 20px;
+}
+.card--featured {
+border: 2px solid #1e3a5f;
+background-color: #f8fbff;    
+}
+.card__title {
+font-size: 20px;
+margin: 0 0 8px 0;
+color: #1e3a5f;    
 } 
-
+.card__subtitle {
+font-size: 14px;
+font-weight: bold;
+color: #555555;
+margin: 0 0 12px 0;    
+}
+.card__text {
+margin: 0;
+}
